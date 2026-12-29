@@ -2,6 +2,7 @@ import { Play, Pause, Download, Clock, Info } from "lucide-react";
 
 export default function JuzCard({
   juz,
+  t,
   isActive,
   isPlaying,
   onPlayToggle,
@@ -37,7 +38,7 @@ export default function JuzCard({
               type="button"
               onClick={() => onShowInfo(juz)}
               className="inline-flex h-7 w-7 items-center justify-center rounded-full text-stone-400 transition hover:bg-emerald-100 hover:text-emerald-900 cursor-pointer"
-              title="View all Surahs in this Juz"
+              title={t.viewSurahs}
             >
               <Info className="h-4 w-4" />
             </button>
@@ -45,7 +46,7 @@ export default function JuzCard({
         </div>
 
         <h3 className="mt-4 font-serif text-lg font-bold text-stone-900">
-          Juz {juz.id}: {juz.name}
+          {t.juzLabel} {juz.id}: {juz.name}
         </h3>
         <p className="mt-1 text-xs text-stone-500">{juz.surahs}</p>
       </div>
@@ -53,7 +54,7 @@ export default function JuzCard({
       <div className="mt-5 flex items-center justify-between border-t border-stone-100 pt-4">
         <div className="flex items-center gap-1.5 text-xs text-stone-500">
           <Clock className="h-3.5 w-3.5" />
-          <span>{hasAudio ? `${juz.duration} • ${juz.size}` : "Coming soon"}</span>
+          <span>{hasAudio ? `${juz.duration} • ${juz.size}` : t.comingSoon}</span>
         </div>
 
         <div className="flex items-center gap-2">
@@ -63,7 +64,7 @@ export default function JuzCard({
                 type="button"
                 onClick={() => onPlayToggle(juz)}
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-emerald-900 text-white transition hover:bg-emerald-800 cursor-pointer"
-                title={isActive && isPlaying ? "Pause" : "Play"}
+                title={isActive && isPlaying ? t.pause : t.play}
               >
                 {isActive && isPlaying ? (
                   <Pause className="h-4 w-4" />
@@ -77,14 +78,14 @@ export default function JuzCard({
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-stone-200 text-stone-700 transition hover:border-emerald-700 hover:bg-emerald-50 hover:text-emerald-900"
-                title="Download MP3"
+                title={t.download}
               >
                 <Download className="h-4 w-4" />
               </a>
             </>
           ) : (
             <span className="rounded-full bg-stone-100 px-2.5 py-1 text-[11px] font-medium text-stone-400">
-              Pending
+              {t.pending}
             </span>
           )}
         </div>
