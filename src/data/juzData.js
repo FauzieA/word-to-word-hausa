@@ -1,5 +1,5 @@
 export const JUZ_DATA = [
-  { id: 1, name: "Alif Lam Meem", arabic: "آلم", surahs: "Al-Fatihah 1 – Al-Baqarah 141", surahList: ["Al-Fatihah", "Al-Baqarah (1–141)"], duration: "7:43", size: "8.4 MB", audioUrl: "https://ia600603.us.archive.org/32/items/baqarah-page-1/Baqarah%20Page%201.mp4" },
+  { id: 1, name: "Alif Lam Meem", arabic: "آلم", surahs: "Al-Fatihah 1 – Al-Baqarah 141", surahList: ["Al-Fatihah", "Al-Baqarah (1–141)"], duration: "5:03", size: "8.4 MB", audioUrl: "https://ia601809.us.archive.org/10/items/whats-app-audio-2026-12-30-at-03.18.49/WhatsApp%20Audio%202026-12-30%20at%2003.18.49.mp3" },
   { id: 2, name: "Sayaqool", arabic: "سَيَقُولُ", surahs: "Al-Baqarah 142 – 252", surahList: ["Al-Baqarah (142–252)"], duration: "42:30", size: "38 MB", audioUrl: "" },
   { id: 3, name: "Tilkal Rusul", arabic: "تِلْكَ الرُّسُلُ", surahs: "Al-Baqarah 253 – Ali 'Imran 92", surahList: ["Al-Baqarah (253–286)", "Ali 'Imran (1–92)"], duration: "44:15", size: "40 MB", audioUrl: "" },
   { id: 4, name: "Lan Tana Loo", arabic: "لَنْ تَنَالُوا", surahs: "Ali 'Imran 93 – An-Nisa 23", surahList: ["Ali 'Imran (93–200)", "An-Nisa (1–23)"], duration: "46:00", size: "42 MB", audioUrl: "" },
