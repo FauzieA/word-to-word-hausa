@@ -37,7 +37,7 @@ export const TRANSLATIONS = {
     badge: " cikakken Tarin Sautin Juzu'ai 30",
     heroTitle: "Sautin Kur'ani Kalma-da-Kalma da Hausa",
     heroSubtitle:
-      "Saurara kai tsaye a burauza ko ka sauke kowane Juzu'i don karatu ba tare da intanet ba. An tsara shi daga Juzu'i na 1 zuwa na 30.",
+      "Saurara kai tsaye ko ka sauke kowane Juzu'i don karatu ba tare da intanet ba. An tsara shi a fayyace, daga Juzu'i na 1 zuwa Juzu'i na 30 don ɗalibai da masu neman ilimi.",
     searchPlaceholder: "Nemi lambar Juzu'i ko Sura...",
     filters: ["Duka 30", "Juzu'i 1 – 10", "Juzu'i 11 – 20", "Juzu'i 21 – 30"],
     juzLabel: "Juzu'i",
